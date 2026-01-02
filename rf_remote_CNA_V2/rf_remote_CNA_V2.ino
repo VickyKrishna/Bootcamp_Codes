@@ -86,7 +86,7 @@ void loop()
         Serial.println("Servo STOP");
       }
     }
-
+// Servo CCW Direction
     if (Channel5 != lastChannel5) {
       lastChannel5 = Channel5;
       data_received_servo_CCW = mapChannelServo_CCW(Channel5);
@@ -104,7 +104,7 @@ void loop()
         Serial.println("Servo STOP");
       }
     }
-
+// Servo CW Direction
     if (Channel8 != lastChannel8) {
       lastChannel8 = Channel8;
       data_received_servo_CW = mapChannelServo_CW(Channel8);
@@ -122,7 +122,7 @@ void loop()
         Serial.println("Servo STOP");
       }
     }
-    
+// Robot Speed Values    
     //Serial.println(data_received);
   if (data_received == "forwardfast"){
       // if(command.substring(11,12) == "#"){
